@@ -9,7 +9,6 @@ import { ROUTE_PATHS } from '@/lib/index';
 import { IMAGES } from '@/assets/images';
 import { Button } from '@/components/ui/button';
 
-
 export default function Home() {
   const featuredPrograms = trainingPrograms.slice(0, 3);
   const featuredTestimonials = testimonials.slice(0, 3);
