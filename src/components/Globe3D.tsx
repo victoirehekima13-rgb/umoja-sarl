@@ -15,7 +15,9 @@ export function Globe3D({ className }: Globe3DProps) {
     const canvas = canvasRef.current
     if (!canvas) return
 
-    const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl')
+    // Use a temporary canvas to test WebGL support without polluting our 2D canvas
+    const testCanvas = document.createElement('canvas')
+    const gl = testCanvas.getContext('webgl') || testCanvas.getContext('experimental-webgl')
     if (!gl) {
       setIsWebGLSupported(false)
       return

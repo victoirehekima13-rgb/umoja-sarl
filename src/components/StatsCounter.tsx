@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { motion, useInView, useMotionValue, useSpring } from 'framer-motion';
-import { Users, Globe, Award, TrendingUp } from 'lucide-react';
+import { Users, Globe, Award, TrendingUp, BookOpen, Building2, Heart, FileText } from 'lucide-react';
 import type { ImpactStat } from '@/lib';
 
 interface StatsCounterProps {
@@ -8,10 +8,24 @@ interface StatsCounterProps {
 }
 
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
+  // lowercase keys
   users: Users,
   globe: Globe,
   award: Award,
   trending: TrendingUp,
+  bookopen: BookOpen,
+  building2: Building2,
+  heart: Heart,
+  filetext: FileText,
+  // PascalCase keys (as used in data/index.ts)
+  Users,
+  Globe,
+  Award,
+  TrendingUp,
+  BookOpen,
+  Building2,
+  Heart,
+  FileText,
 };
 
 function AnimatedCounter({ value, suffix = '', prefix = '' }: { value: number; suffix?: string; prefix?: string }) {

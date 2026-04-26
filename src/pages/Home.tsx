@@ -9,6 +9,7 @@ import { ROUTE_PATHS } from '@/lib/index';
 import { IMAGES } from '@/assets/images';
 import { Button } from '@/components/ui/button';
 
+
 export default function Home() {
   const featuredPrograms = trainingPrograms.slice(0, 3);
   const featuredTestimonials = testimonials.slice(0, 3);
@@ -23,8 +24,7 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-b from-background/50 via-transparent to-background/70 z-10" />
         
         <div className="container mx-auto px-4 relative z-20 text-center">
-          <img
-            src="./IMG-20260408-WA0016;jpg"
+          <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: [0.4, 0, 0.2, 1] }}
